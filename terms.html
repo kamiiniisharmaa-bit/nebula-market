@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nebula Market · Terms of Service | cosmic commerce</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background: #fefaf5;
+      color: #1C1B1A;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* header / navigation (consistent with homepage) */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 28px 0 20px;
+      border-bottom: 1px solid #e2dcd2;
+    }
+
+    .logo {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #3A1C71, #D76D77, #FFAF7B);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .logo span {
+      font-size: 1.3rem;
+      background: none;
+      color: #3A2C2C;
+      -webkit-background-clip: unset;
+      background-clip: unset;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #2c2b28;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #c45c4a;
+    }
+
+    .nav-icons {
+      display: flex;
+      gap: 20px;
+      font-size: 1.3rem;
+    }
+
+    .nav-icons i {
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .nav-icons i:hover {
+      transform: scale(1.05);
+      color: #c45c4a;
+    }
+
+    /* terms hero section */
+    .terms-hero {
+      background: linear-gradient(115deg, #f4ede4 0%, #fff7ef 100%);
+      border-radius: 48px;
+      padding: 48px 48px;
+      margin: 48px 0 40px;
+      text-align: center;
+    }
+
+    .terms-hero h1 {
+      font-size: 2.7rem;
+      font-weight: 700;
+      background: linear-gradient(145deg, #2D1B4E, #B85C4A);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 16px;
+    }
+
+    .terms-hero p {
+      font-size: 1.1rem;
+      color: #4f4940;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    .last-updated {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      background: #e9e1d7;
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 60px;
+      color: #4f3f32;
+    }
+
+    /* terms main content */
+    .terms-content {
+      background: #ffffff;
+      border-radius: 40px;
+      padding: 48px 56px;
+      margin: 20px 0 70px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.03);
+      border: 1px solid #efe7df;
+    }
+
+    .terms-section {
+      margin-bottom: 42px;
+      scroll-margin-top: 30px;
+    }
+
+    .terms-section h2 {
+      font-size: 1.7rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #2C241E;
+      border-left: 5px solid #c45c4a;
+      padding-left: 18px;
+    }
+
+    .terms-section h2 i {
+      color: #c45c4a;
+      font-size: 1.6rem;
+    }
+
+    .terms-section h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 24px 0 12px 0;
+      color: #3d342b;
+    }
+
+    .terms-section p {
+      margin-bottom: 16px;
+      color: #2e2b27;
+      font-weight: 400;
+    }
+
+    .terms-section ul, .terms-section ol {
+      margin: 12px 0 18px 32px;
+      color: #46413b;
+    }
+
+    .terms-section li {
+      margin: 8px 0;
+    }
+
+    .highlight-box {
+      background: #f9f4ef;
+      padding: 22px 28px;
+      border-radius: 28px;
+      margin: 24px 0;
+      border-left: 4px solid #c45c4a;
+    }
+
+    a {
+      color: #c45c4a;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    hr {
+      margin: 32px 0;
+      border: none;
+      border-top: 2px dashed #e8dfd6;
+    }
+
+    /* table of contents sidebar / quick links */
+    .terms-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .terms-toc {
+      flex: 0 0 240px;
+      background: #fefaf5;
+      padding: 20px 0;
+      position: sticky;
+      top: 24px;
+      align-self: start;
+    }
+
+    .terms-toc h4 {
+      font-weight: 600;
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      letter-spacing: -0.2px;
+      color: #2a241e;
+    }
+
+    .terms-toc ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .terms-toc li {
+      margin: 12px 0;
+    }
+
+    .terms-toc a {
+      color: #5c5348;
+      font-weight: 400;
+      font-size: 0.9rem;
+      transition: 0.2s;
+      display: inline-block;
+    }
+
+    .terms-toc a:hover {
+      color: #c45c4a;
+      transform: translateX(4px);
+      text-decoration: none;
+    }
+
+    .main-terms {
+      flex: 1;
+    }
+
+    /* footer */
+    footer {
+      border-top: 1px solid #e2d9d0;
+      padding: 48px 0 32px;
+      margin-top: 20px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .footer-col h4 {
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .footer-col p, .footer-col a {
+      color: #5f574c;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    .social-icons i {
+      font-size: 1.4rem;
+      margin-right: 18px;
+      color: #403a32;
+      transition: 0.2s;
+    }
+
+    .social-icons i:hover {
+      color: #c45c4a;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 48px;
+      color: #857a6b;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 900px) {
+      .terms-wrapper {
+        flex-direction: column;
+      }
+      .terms-toc {
+        position: static;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #ede3d9;
+        padding-bottom: 20px;
+      }
+      .terms-content {
+        padding: 32px 24px;
+      }
+      .terms-hero h1 {
+        font-size: 2rem;
+      }
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .nav-links {
+        gap: 24px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- unique navigation same as nebula market identity -->
+  <nav class="navbar">
+    <div class="logo">
+      NEBULA<span> MARKET</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="about.html">About Us</a>
+    </div>
+    <div class="nav-icons">
+      <i class="fas fa-search"></i>
+      <i class="far fa-user"></i>
+      <i class="fas fa-shopping-bag"></i>
+    </div>
+  </nav>
+
+  <!-- terms header section -->
+  <div class="terms-hero">
+    <h1><i class="fas fa-scroll"></i> Celestial Terms</h1>
+    <p>Guiding principles for your journey through Nebula Market — transparency, fairness, and cosmic respect.</p>
+    <div class="last-updated"><i class="far fa-calendar-alt"></i> last updated: June 11, 2026</div>
+  </div>
+
+  <!-- two-column layout with table of contents + terms content -->
+  <div class="terms-wrapper">
+    <aside class="terms-toc">
+      <h4><i class="fas fa-moon"></i> orbit index</h4>
+      <ul>
+        <li><a href="#agreement">📜 1. Acceptance of Terms</a></li>
+        <li><a href="#account">🌙 2. Account & Registration</a></li>
+        <li><a href="#orders">🛸 3. Orders & Payments</a></li>
+        <li><a href="#shipping">📦 4. Shipping & Cosmic Delivery</a></li>
+        <li><a href="#returns">🔄 5. Returns & Exchanges</a></li>
+        <li><a href="#intellectual">✨ 6. Intellectual Property</a></li>
+        <li><a href="#prohibited">⚠️ 7. Prohibited Conduct</a></li>
+        <li><a href="#disclaimers">🌠 8. Disclaimers & Liability</a></li>
+        <li><a href="#governing">⚖️ 9. Governing Law</a></li>
+        <li><a href="#changes">📡 10. Changes to Terms</a></li>
+        <li><a href="#contact">🪐 11. Contact Nebula</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-terms">
+      <div class="terms-content">
+        <!-- section 1 -->
+        <div id="agreement" class="terms-section">
+          <h2><i class="fas fa-file-signature"></i> 1. Acceptance of Terms</h2>
+          <p>Welcome to Nebula Market ("we," "us," "our," or "Nebula Market"). By accessing or using our website (the "Site") and purchasing any cosmic goods, you agree to be bound by these Terms of Service ("Terms"). If you do not agree to all provisions, please refrain from using our services.</p>
+          <div class="highlight-box">
+            <i class="fas fa-hand-peace"></i> <strong>Cosmic agreement:</strong> These Terms apply to all visitors, users, and interstellar explorers who engage with Nebula Market.
+          </div>
+        </div>
+
+        <!-- section 2 -->
+        <div id="account" class="terms-section">
+          <h2><i class="fas fa-user-astronaut"></i> 2. Account & Registration</h2>
+          <p>To access certain features, you may create a Nebula Orbit Account. You are responsible for maintaining the confidentiality of your login credentials and for all activities under your account.</p>
+          <ul>
+            <li>You must be at least 18 years old or have legal parental consent.</li>
+            <li>Provide accurate, current, and complete information during registration.</li>
+            <li>Notify us immediately of any unauthorized use of your account.</li>
+          </ul>
+          <p>Nebula Market reserves the right to suspend or terminate accounts that violate these Terms.</p>
+        </div>
+
+        <!-- section 3 -->
+        <div id="orders" class="terms-section">
+          <h2><i class="fas fa-credit-card"></i> 3. Orders & Payments</h2>
+          <p>All purchases made through Nebula Market are subject to product availability and price validation. We accept major credit cards, digital wallets, and stellar gift cards.</p>
+          <ul>
+            <li>Prices are listed in USD and may change without notice.</li>
+            <li>After placing an order, you will receive an email confirmation. We reserve the right to cancel any order due to suspicious activity or stock unavailability.</li>
+            <li>By completing a purchase, you authorize us to charge the provided payment method.</li>
+          </ul>
+        </div>
+
+        <!-- section 4 shipping -->
+        <div id="shipping" class="terms-section">
+          <h2><i class="fas fa-rocket"></i> 4. Shipping & Cosmic Delivery</h2>
+          <p>We ship to most terrestrial addresses and selected orbital hubs. Estimated delivery times are displayed at checkout, but actual delivery may vary based on your location.</p>
+          <div class="highlight-box">
+            <i class="fas fa-truck-fast"></i> <strong>Nebula Promise:</strong> Once your order ships, you'll receive tracking information. Risk of loss passes to you upon delivery to the carrier. For lost packages, please contact our support team within 14 days.
+          </div>
+        </div>
+
+        <!-- section 5 returns -->
+        <div id="returns" class="terms-section">
+          <h2><i class="fas fa-undo-alt"></i> 5. Returns & Exchanges</h2>
+          <p>We accept returns of unused, unopened items within <strong>30 days</strong> of delivery for a full refund to the original payment method. Custom or final sale items (marked "Nebula Archive") are non-returnable.</p>
+          <ul>
+            <li>To initiate a return, visit your account portal or contact starlight@nebulamarket.com.</li>
+            <li>Return shipping fees are the responsibility of the customer unless the item arrived damaged or defective.</li>
+            <li>Refunds are processed within 7–10 business days after we receive the returned item.</li>
+          </ul>
+        </div>
+
+        <!-- section 6 intellectual property -->
+        <div id="intellectual" class="terms-section">
+          <h2><i class="fas fa-copyright"></i> 6. Intellectual Property</h2>
+          <p>All content on the Site — including product photography, graphics, logos, copywriting, and the "Nebula Market" brand — is the exclusive property of Nebula Market or its licensors. You may not reproduce, distribute, or create derivative works without our prior written consent.</p>
+          <p>Unauthorized use of any trademarks or copyrighted material may result in legal action under applicable interstellar and earthly laws.</p>
+        </div>
+
+        <!-- section 7 prohibited conduct -->
+        <div id="prohibited" class="terms-section">
+          <h2><i class="fas fa-ban"></i> 7. Prohibited Conduct</h2>
+          <p>When using our services, you agree not to:</p>
+          <ul>
+            <li>Violate any laws or regulations.</li>
+            <li>Attempt to interfere with the security or functionality of the Site.</li>
+            <li>Use robots, scrapers, or other automated means to access our product data without permission.</li>
+            <li>Impersonate another person or entity.</li>
+            <li>Engage in any activity that disrupts the cosmic harmony of our community.</li>
+          </ul>
+        </div>
+
+        <!-- section 8 disclaimers -->
+        <div id="disclaimers" class="terms-section">
+          <h2><i class="fas fa-shield-alt"></i> 8. Disclaimers & Limitation of Liability</h2>
+          <p>Nebula Market provides the Site and all products on an "as is" and "as available" basis. To the fullest extent permitted by law, we disclaim all warranties, express or implied, including merchantability or fitness for a particular purpose.</p>
+          <p><strong>Limitation of Liability:</strong> In no event shall Nebula Market, its directors, employees, or partners be liable for any indirect, incidental, or consequential damages arising from your use of our products or services, even if advised of the possibility of such damages. Our total liability shall not exceed the amount paid by you for the product giving rise to the claim.</p>
+          <div class="highlight-box">
+            <i class="fas fa-meteor"></i> <strong>Nebula Note:</strong> Some jurisdictions do not allow certain warranty exclusions — these limitations may not apply to you.
+          </div>
+        </div>
+
+        <!-- section 9 governing law -->
+        <div id="governing" class="terms-section">
+          <h2><i class="fas fa-gavel"></i> 9. Governing Law & Dispute Resolution</h2>
+          <p>These Terms shall be governed by and construed in accordance with the laws of the State of California, without regard to conflict-of-law principles. Any legal dispute arising from these Terms or your use of Nebula Market shall be resolved exclusively in the state or federal courts located in Los Angeles County, California.</p>
+          <p>Prior to filing a lawsuit, you agree to contact us to attempt an informal resolution. Small claims actions remain optional where permitted.</p>
+        </div>
+
+        <!-- section 10 changes to terms -->
+        <div id="changes" class="terms-section">
+          <h2><i class="fas fa-edit"></i> 10. Changes to Terms</h2>
+          <p>We may update these Terms occasionally to reflect new practices, legal requirements, or cosmic improvements. The "last updated" date at the top of this page indicates when changes were made. Your continued use of the Site after any modification constitutes acceptance of the revised Terms. Material changes will be notified via email or a prominent notice on our homepage.</p>
+        </div>
+
+        <!-- section 11 contact -->
+        <div id="contact" class="terms-section">
+          <h2><i class="fas fa-envelope"></i> 11. Contact Nebula Market</h2>
+          <p>If you have any questions about these Terms, please reach out to our legal cosmos team:</p>
+          <p><i class="fas fa-paper-plane"></i> Email: <strong>legal@nebulamarket.com</strong><br>
+          <i class="fas fa-map-marker-alt"></i> Mail: 42 Celestial Lane, Suite 9, Los Angeles, CA 90014, USA</p>
+          <p>For customer service inquiries regarding orders, please visit our <a href="#">Support Center</a>.</p>
+        </div>
+
+        <hr>
+        <p style="text-align: center; font-size: 0.85rem; color:#7b6e5d;">By shopping with Nebula Market, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>NEBULA MARKET</h4>
+        <p>cosmic curiosity shop <br>since 2025</p>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-pinterest"></i>
+          <i class="fab fa-x-twitter"></i>
+        </div>
+      </div>
+      <div class="footer-col">
+        
+    </div>
+    <div class="copyright">
+      <i class="far fa-copyright"></i> 2026 NEBULA MARKET — where galaxies meet craftsmanship. all rights reserved. | <a href="#" style="color:#c45c4a;">Privacy Policy</a> | <a href="#" style="color:#c45c4a;">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<!-- simple scroll / smooth anchor script -->
+<script>
+  document.querySelectorAll('.terms-toc a, .terms-section h2 a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const hash = this.getAttribute('href');
+      if (hash && hash.startsWith('#')) {
+        e.preventDefault();
+        const target = document.querySelector(hash);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          history.pushState(null, null, hash);
+        }
+      }
+    });
+  });
+  // adjust for any missing hash on load
+  if (window.location.hash) {
+    const el = document.querySelector(window.location.hash);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>

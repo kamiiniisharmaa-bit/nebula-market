@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nebula Market · About Us | cosmic storytellers & curators</title>
+  <!-- Google Fonts + Font Awesome 6 -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background: #fefaf5;
+      color: #1C1B1A;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* navigation consistent with brand */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 28px 0 20px;
+      border-bottom: 1px solid #e2dcd2;
+    }
+
+    .logo {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #3A1C71, #D76D77, #FFAF7B);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .logo span {
+      font-size: 1.3rem;
+      background: none;
+      color: #3A2C2C;
+      -webkit-background-clip: unset;
+      background-clip: unset;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #2c2b28;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #c45c4a;
+    }
+
+    .nav-icons {
+      display: flex;
+      gap: 20px;
+      font-size: 1.3rem;
+    }
+
+    .nav-icons i {
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .nav-icons i:hover {
+      transform: scale(1.05);
+      color: #c45c4a;
+    }
+
+    /* about hero section */
+    .about-hero {
+      background: linear-gradient(115deg, #f4ede4 0%, #fff7ef 100%);
+      border-radius: 48px;
+      padding: 56px 48px;
+      margin: 48px 0 56px;
+      text-align: center;
+    }
+
+    .about-hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      background: linear-gradient(145deg, #2D1B4E, #B85C4A);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .about-hero .tagline {
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: #4f4940;
+      max-width: 680px;
+      margin: 0 auto;
+      font-style: italic;
+    }
+
+    .story-divider {
+      display: inline-block;
+      margin: 24px 0 10px;
+      font-size: 2rem;
+      color: #c8b79f;
+    }
+
+    /* mission banner */
+    .mission-banner {
+      background: #1e1b1a;
+      border-radius: 48px;
+      padding: 48px 40px;
+      margin: 40px 0 60px;
+      color: #fef2e6;
+      text-align: center;
+    }
+
+    .mission-banner h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+    }
+
+    .mission-banner p {
+      max-width: 720px;
+      margin: 18px auto 0;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    /* story grid (our origin) */
+    .story-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      align-items: center;
+      margin: 60px 0 70px;
+    }
+
+    .story-text {
+      flex: 1.2;
+    }
+
+    .story-text h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      border-left: 5px solid #c45c4a;
+      padding-left: 20px;
+    }
+
+    .story-text p {
+      margin-bottom: 20px;
+      color: #3b352e;
+      font-size: 1.02rem;
+    }
+
+    .story-image {
+      flex: 1;
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 24px 36px -16px rgba(0,0,0,0.15);
+    }
+
+    .story-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: 0.4s;
+    }
+
+    .story-image:hover img {
+      transform: scale(1.02);
+    }
+
+    /* values section */
+    .values-section {
+      margin: 70px 0 60px;
+      text-align: center;
+    }
+
+    .values-section h2 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .values-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+      margin-top: 48px;
+    }
+
+    .value-card {
+      background: #ffffff;
+      border-radius: 32px;
+      padding: 32px 24px;
+      width: 260px;
+      text-align: center;
+      box-shadow: 0 10px 22px rgba(0,0,0,0.03);
+      border: 1px solid #efe7df;
+      transition: all 0.25s;
+    }
+
+    .value-card:hover {
+      transform: translateY(-8px);
+      border-color: #decbb8;
+    }
+
+    .value-card i {
+      font-size: 2.8rem;
+      color: #c45c4a;
+      margin-bottom: 20px;
+    }
+
+    .value-card h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .value-card p {
+      font-size: 0.9rem;
+      color: #676055;
+    }
+
+    /* team section */
+    .team-section {
+      margin: 70px 0 60px;
+    }
+
+    .team-section h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom: 48px;
+    }
+
+    .team-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+
+    .team-card {
+      background: white;
+      border-radius: 36px;
+      width: 260px;
+      text-align: center;
+      padding: 28px 20px 24px;
+      transition: 0.25s;
+      border: 1px solid #f0e8e0;
+    }
+
+    .team-card img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+    }
+
+    .team-card h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .team-card .role {
+      color: #c45c4a;
+      font-weight: 500;
+      margin: 6px 0 12px;
+    }
+
+    .team-card p {
+      font-size: 0.85rem;
+      color: #6f665a;
+    }
+
+    /* sustainability / cosmic impact */
+    .impact-block {
+      background: #e9e1d7;
+      border-radius: 48px;
+      padding: 54px 40px;
+      margin: 60px 0 50px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .impact-text {
+      flex: 1.2;
+    }
+
+    .impact-text h2 {
+      font-size: 1.9rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .impact-text p {
+      margin-bottom: 18px;
+      color: #2d2924;
+    }
+
+    .impact-badge {
+      display: inline-block;
+      background: #1e1b1a;
+      padding: 8px 20px;
+      border-radius: 60px;
+      color: #f9efdf;
+      font-weight: 500;
+    }
+
+    .impact-image {
+      flex: 0.8;
+      border-radius: 32px;
+      overflow: hidden;
+    }
+
+    .impact-image img {
+      width: 100%;
+      display: block;
+    }
+
+    /* newsletter (same as homepage but consistent) */
+    .newsletter {
+      background: #f1eae2;
+      border-radius: 56px;
+      padding: 52px 36px;
+      text-align: center;
+      margin: 40px 0 70px;
+    }
+
+    .newsletter h3 {
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    .newsletter p {
+      margin: 12px 0 24px;
+      color: #4d3f33;
+    }
+
+    .news-form {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .news-form input {
+      flex: 2;
+      padding: 14px 20px;
+      border-radius: 80px;
+      border: 1px solid #ddd0c2;
+      font-family: inherit;
+      background: white;
+    }
+
+    .news-form button {
+      background: #1e1b1a;
+      border: none;
+      padding: 0 28px;
+      border-radius: 80px;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .news-form button:hover {
+      background: #c45c4a;
+    }
+
+    /* footer */
+    footer {
+      border-top: 1px solid #e2d9d0;
+      padding: 48px 0 32px;
+      margin-top: 20px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .footer-col h4 {
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .footer-col p, .footer-col a {
+      color: #5f574c;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    .social-icons i {
+      font-size: 1.4rem;
+      margin-right: 18px;
+      color: #403a32;
+      transition: 0.2s;
+    }
+
+    .social-icons i:hover {
+      color: #c45c4a;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 48px;
+      color: #857a6b;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 800px) {
+      .about-hero h1 {
+        font-size: 2.3rem;
+      }
+      .story-grid {
+        flex-direction: column;
+      }
+      .impact-block {
+        flex-direction: column;
+      }
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .nav-links {
+        gap: 24px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+      .values-grid {
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- navigation nebula market consistent -->
+  <nav class="navbar">
+    <div class="logo">
+      NEBULA<span> MARKET</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="about.html">About Us</a>
+    </div>
+    <div class="nav-icons">
+      <i class="fas fa-search"></i>
+      <i class="far fa-user"></i>
+      <i class="fas fa-shopping-bag"></i>
+    </div>
+  </nav>
+
+  <!-- about hero with unique storytelling -->
+  <div class="about-hero">
+    <h1><i class="fas fa-spa"></i> we are Nebula Market</h1>
+    <div class="tagline">curiosity驱动的 design · objects with soul · a community under the same sky</div>
+    <div class="story-divider">✧  ✦  ✧</div>
+  </div>
+
+  <!-- mission banner -->
+  <div class="mission-banner">
+    <h2>🌌 our mission: ignite wonder through intentional objects</h2>
+    <p>We bridge ancient craft and future imagination, bringing you home goods, ceramics, textiles, and apothecary that feel like relics from a kinder, more curious universe.</p>
+  </div>
+
+  <!-- origin story grid with image -->
+  <div class="story-grid">
+    <div class="story-text">
+      <h2>the origin story</h2>
+      <p>Nebula Market was born in 2025, not from a boardroom, but from a tiny studio overlooking the Pacific — where two designers and a ceramicist dreamed of a place where objects carry memory, mystery, and meaning. Frustrated by mass production and disposability, we began traveling to meet artisans, slow-makers, and independent studios who honor their materials.</p>
+      <p>The name "Nebula" reflects our belief that creativity, like stardust, coalesces into something luminous over time. Today, we collaborate with over 40 independent artists across the globe and run a digital marketplace that champions transparency, artistry, and cosmic wonder.</p>
+      <p>We invite you to explore our constellations: each product tells a story of human hands, raw elements, and the quiet magic of making.</p>
+    </div>
+    <div class="story-image">
+      <img src="https://picsum.photos/id/210/600/500" alt="Nebula studio atmosphere artisan workspace">
+    </div>
+  </div>
+
+  <!-- core values -->
+  <div class="values-section">
+    <h2>✨ stellar values</h2>
+    <p>the principles that guide our galaxy</p>
+    <div class="values-grid">
+      <div class="value-card">
+        <i class="fas fa-hand-sparkles"></i>
+        <h3>Radical Craft</h3>
+        <p>We uplift traditional techniques & small-batch production.</p>
+      </div>
+      <div class="value-card">
+        <i class="fas fa-leaf"></i>
+        <h3>Earth First</h3>
+        <p>Packaging from recycled materials, plastic-free shipping.</p>
+      </div>
+      <div class="value-card">
+        <i class="fas fa-moon"></i>
+        <h3>Slow Cosmos</h3>
+        <p>Seasonal drops, no overproduction — timeless design over trends.</p>
+      </div>
+      <div class="value-card">
+        <i class="fas fa-hand-holding-heart"></i>
+        <h3>Fair Orbit</h3>
+        <p>Equitable partnerships with every artist & maker we feature.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- team section with unique images -->
+  <div class="team-section">
+    <h2>🪐 the nebula crew</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="https://picsum.photos/id/64/150/150" alt="founder portrait">
+        <h3>Luna Velez</h3>
+        <div class="role">founder & creative director</div>
+        <p>Former ceramicist with a passion for tactile storytelling.</p>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/91/150/150" alt="curator">
+        <h3>Kai Shepherd</h3>
+        <div class="role">head curator</div>
+        <p>Scours the globe for hidden talents and ethical makers.</p>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/26/150/150" alt="sustainability lead">
+        <h3>Samira Okafor</h3>
+        <div class="role">sustainability guardian</div>
+        <p>Zero-waste logistics & carbon-conscious operations.</p>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/169/150/150" alt="customer experience">
+        <h3>Juno Park</h3>
+        <div class="role">cosmic concierge</div>
+        <p>Ensures every inquiry feels like star-lit guidance.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- sustainability + impact -->
+  <div class="impact-block">
+    <div class="impact-text">
+      <h2>♻️ beyond commerce: cosmic impact</h2>
+      <p>We believe a business can be a force for regeneration. Since launch, we've planted 2,500+ trees in partnership with Eden Reforestation, and 1% of every purchase supports art programs in underfunded schools. Our packaging is 100% plastic-free, using compostable mailers and recycled cardboard.</p>
+      <p><strong>Nebula Orbit Rewards</strong> members can also earn "impact points" to fund community kiln projects or textile upcycling workshops. Together, we're making a universe that cares for both creators and the planet.</p>
+      <span class="impact-badge"><i class="fas fa-seedling"></i> B Corp pending · climate neutral certified 2026</span>
+    </div>
+    <div class="impact-image">
+      <img src="https://picsum.photos/id/178/500/400" alt="sustainable studio impact">
+    </div>
+  </div>
+
+  <!-- newsletter signup (brand consistent) -->
+  <div class="newsletter">
+    <h3><i class="fas fa-star"></i> join the cosmic circle</h3>
+    <p>be the first to explore new constellations, early access, and lunar rituals</p>
+    <div class="news-form">
+      <input type="email" placeholder="your stellar email">
+      <button>subscribe →</button>
+    </div>
+  </div>
+</div>
+
+<!-- footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>NEBULA MARKET</h4>
+        <p>cosmic curiosity shop <br>since 2025</p>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-pinterest"></i>
+          <i class="fab fa-x-twitter"></i>
+        </div>
+      </div>
+      <div class="footer-col">
+        
+    </div>
+    <div class="copyright">
+      <i class="far fa-copyright"></i> 2026 NEBULA MARKET — where galaxies meet craftsmanship. all rights reserved. | <a href="#" style="color:#c45c4a;">Privacy Policy</a> | <a href="#" style="color:#c45c4a;">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<!-- simple newsletter interaction -->
+<script>
+  const subBtn = document.querySelector('.news-form button');
+  if (subBtn) {
+    subBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const inputField = document.querySelector('.news-form input');
+      if (inputField.value.trim() !== "") {
+        alert("✨ Welcome to Nebula's orbit! You'll receive cosmic updates soon.");
+        inputField.value = "";
+      } else {
+        alert("🪐 Enter your email to journey with us.");
+      }
+    });
+  }
+</script>
+</body>
+</html>

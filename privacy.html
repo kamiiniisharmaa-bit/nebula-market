@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nebula Market · Privacy Policy | cosmic data guardianship</title>
+  <!-- Google Fonts + Font Awesome 6 -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background: #fefaf5;
+      color: #1C1B1A;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* navigation identical to brand style */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 28px 0 20px;
+      border-bottom: 1px solid #e2dcd2;
+    }
+
+    .logo {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #3A1C71, #D76D77, #FFAF7B);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .logo span {
+      font-size: 1.3rem;
+      background: none;
+      color: #3A2C2C;
+      -webkit-background-clip: unset;
+      background-clip: unset;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #2c2b28;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #c45c4a;
+    }
+
+    .nav-icons {
+      display: flex;
+      gap: 20px;
+      font-size: 1.3rem;
+    }
+
+    .nav-icons i {
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .nav-icons i:hover {
+      transform: scale(1.05);
+      color: #c45c4a;
+    }
+
+    /* privacy header section */
+    .privacy-hero {
+      background: linear-gradient(115deg, #f4ede4 0%, #fff7ef 100%);
+      border-radius: 48px;
+      padding: 48px 48px;
+      margin: 48px 0 40px;
+      text-align: center;
+    }
+
+    .privacy-hero h1 {
+      font-size: 2.7rem;
+      font-weight: 700;
+      background: linear-gradient(145deg, #2D1B4E, #B85C4A);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 16px;
+    }
+
+    .privacy-hero p {
+      font-size: 1.1rem;
+      color: #4f4940;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    .last-updated {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      background: #e9e1d7;
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 60px;
+      color: #4f3f32;
+    }
+
+    /* main privacy content card */
+    .privacy-content {
+      background: #ffffff;
+      border-radius: 40px;
+      padding: 48px 56px;
+      margin: 20px 0 70px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.03);
+      border: 1px solid #efe7df;
+    }
+
+    .privacy-section {
+      margin-bottom: 42px;
+      scroll-margin-top: 30px;
+    }
+
+    .privacy-section h2 {
+      font-size: 1.7rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #2C241E;
+      border-left: 5px solid #c45c4a;
+      padding-left: 18px;
+    }
+
+    .privacy-section h2 i {
+      color: #c45c4a;
+      font-size: 1.6rem;
+    }
+
+    .privacy-section h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 24px 0 12px 0;
+      color: #3d342b;
+    }
+
+    .privacy-section p {
+      margin-bottom: 16px;
+      color: #2e2b27;
+      font-weight: 400;
+    }
+
+    .privacy-section ul, .privacy-section ol {
+      margin: 12px 0 18px 32px;
+      color: #46413b;
+    }
+
+    .privacy-section li {
+      margin: 8px 0;
+    }
+
+    .highlight-box {
+      background: #f9f4ef;
+      padding: 22px 28px;
+      border-radius: 28px;
+      margin: 24px 0;
+      border-left: 4px solid #c45c4a;
+    }
+
+    .data-table {
+      overflow-x: auto;
+      margin: 24px 0;
+    }
+
+    .data-table table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fefaf5;
+      border-radius: 20px;
+    }
+
+    .data-table th, .data-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid #e7dfd5;
+    }
+
+    .data-table th {
+      font-weight: 600;
+      background: #f3ede6;
+      color: #2d241e;
+    }
+
+    a {
+      color: #c45c4a;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    hr {
+      margin: 32px 0;
+      border: none;
+      border-top: 2px dashed #e8dfd6;
+    }
+
+    /* two column layout with TOC */
+    .privacy-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .privacy-toc {
+      flex: 0 0 240px;
+      background: #fefaf5;
+      padding: 20px 0;
+      position: sticky;
+      top: 24px;
+      align-self: start;
+    }
+
+    .privacy-toc h4 {
+      font-weight: 600;
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      letter-spacing: -0.2px;
+      color: #2a241e;
+    }
+
+    .privacy-toc ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .privacy-toc li {
+      margin: 12px 0;
+    }
+
+    .privacy-toc a {
+      color: #5c5348;
+      font-weight: 400;
+      font-size: 0.9rem;
+      transition: 0.2s;
+      display: inline-block;
+    }
+
+    .privacy-toc a:hover {
+      color: #c45c4a;
+      transform: translateX(4px);
+      text-decoration: none;
+    }
+
+    .main-privacy {
+      flex: 1;
+    }
+
+    /* footer */
+    footer {
+      border-top: 1px solid #e2d9d0;
+      padding: 48px 0 32px;
+      margin-top: 20px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .footer-col h4 {
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .footer-col p, .footer-col a {
+      color: #5f574c;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    .social-icons i {
+      font-size: 1.4rem;
+      margin-right: 18px;
+      color: #403a32;
+      transition: 0.2s;
+    }
+
+    .social-icons i:hover {
+      color: #c45c4a;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 48px;
+      color: #857a6b;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 900px) {
+      .privacy-wrapper {
+        flex-direction: column;
+      }
+      .privacy-toc {
+        position: static;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #ede3d9;
+        padding-bottom: 20px;
+      }
+      .privacy-content {
+        padding: 32px 24px;
+      }
+      .privacy-hero h1 {
+        font-size: 2rem;
+      }
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .nav-links {
+        gap: 24px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- navigation: consistent nebula market identity -->
+  <nav class="navbar">
+    <div class="logo">
+      NEBULA<span> MARKET</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="about.html">About Us</a>
+    </div>
+    <div class="nav-icons">
+      <i class="fas fa-search"></i>
+      <i class="far fa-user"></i>
+      <i class="fas fa-shopping-bag"></i>
+    </div>
+  </nav>
+
+  <!-- privacy header -->
+  <div class="privacy-hero">
+    <h1><i class="fas fa-lock"></i> Cosmic Privacy Pact</h1>
+    <p>Your data is stardust — respected, protected, and never exploited. Read how Nebula Market honors your privacy across the galaxy.</p>
+    <div class="last-updated"><i class="far fa-calendar-alt"></i> effective: June 11, 2026</div>
+  </div>
+
+  <!-- two column layout with TOC + main content -->
+  <div class="privacy-wrapper">
+    <aside class="privacy-toc">
+      <h4><i class="fas fa-globe"></i> stellar index</h4>
+      <ul>
+        <li><a href="#intro">🪐 1. Introduction & Scope</a></li>
+        <li><a href="#information">📋 2. Information We Collect</a></li>
+        <li><a href="#usage">⚙️ 3. How We Use Your Data</a></li>
+        <li><a href="#sharing">🤝 4. Sharing & Disclosure</a></li>
+        <li><a href="#cookies">🍪 5. Cookies & Tracking</a></li>
+        <li><a href="#rights">🔒 6. Your Privacy Rights</a></li>
+        <li><a href="#security">🛡️ 7. Data Security</a></li>
+        <li><a href="#children">🧒 8. Children's Privacy</a></li>
+        <li><a href="#international">🌍 9. International Transfers</a></li>
+        <li><a href="#changes">📡 10. Changes to Policy</a></li>
+        <li><a href="#contact">💫 11. Contact Our Data Guardian</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-privacy">
+      <div class="privacy-content">
+        <!-- 1. intro -->
+        <div id="intro" class="privacy-section">
+          <h2><i class="fas fa-star-of-life"></i> 1. Introduction & Scope</h2>
+          <p>Nebula Market ("we", "us", "our") is committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you visit our website <strong>nebulamarket.com</strong> (the "Site"), make a purchase, or interact with our cosmic community. By using our services, you consent to the practices described in this policy.</p>
+          <div class="highlight-box">
+            <i class="fas fa-hand-sparkles"></i> <strong>Our cosmic promise:</strong> We never sell your personal data. Transparency and trust are the pillars of our nebula.
+          </div>
+        </div>
+
+        <!-- 2. information we collect -->
+        <div id="information" class="privacy-section">
+          <h2><i class="fas fa-database"></i> 2. Information We Collect</h2>
+          <p>We may collect the following categories of information when you interact with Nebula Market:</p>
+          <div class="data-table">
+            <table>
+              <thead>
+                <tr><th>Category</th><th>Examples</th><th>Legal basis (where applicable)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Identity Data</strong></td><td>Full name, username, date of birth</td><td>Contract / Legitimate Interest</td></tr>
+                <tr><td><strong>Contact Data</strong></td><td>Email address, shipping/billing address, phone number</td><td>Contract / Legal obligation</td></tr>
+                <tr><td><strong>Transaction Data</strong></td><td>Purchase history, payment details (via secure processor), returns</td><td>Contract / Legal</td></tr>
+                <tr><td><strong>Technical Data</strong></td><td>IP address, browser type, device identifiers, cookies</td><td>Consent / Legitimate Interest</td></tr>
+                <tr><td><strong>Profile Data</strong></td><td>Wishlist, reviews, preferences, password</td><td>Consent / Contract</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>We also collect aggregated, anonymized data for analytics and service improvement.</p>
+        </div>
+
+        <!-- 3. how we use your data -->
+        <div id="usage" class="privacy-section">
+          <h2><i class="fas fa-chart-line"></i> 3. How We Use Your Information</h2>
+          <p>Your data helps us create a personalized, secure shopping experience. Primary uses include:</p>
+          <ul>
+            <li>Processing and fulfilling orders (e.g., shipping confirmations, payment processing).</li>
+            <li>Managing your account, wishlist, and loyalty rewards (Nebula Orbit).</li>
+            <li>Sending you cosmic updates, promotions, and abandoned cart reminders (with opt-out).</li>
+            <li>Improving our Site, products, and customer support.</li>
+            <li>Preventing fraud, maintaining security, and complying with legal obligations.</li>
+          </ul>
+          <p>We never use your sensitive personal data for automated decision-making that produces legal effects without your explicit consent.</p>
+        </div>
+
+        <!-- 4. sharing & disclosure -->
+        <div id="sharing" class="privacy-section">
+          <h2><i class="fas fa-share-alt"></i> 4. Sharing & Disclosure</h2>
+          <p>We only share your information in the following limited circumstances:</p>
+          <ul>
+            <li><strong>Service Providers:</strong> Trusted third parties (e.g., payment gateways, shipping carriers, email platforms) who assist in operating our business.</li>
+            <li><strong>Legal Compliance:</strong> If required by law, subpoena, or to protect the rights and safety of Nebula Market, our customers, or the public.</li>
+            <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or asset sale, your data may be transferred with notice.</li>
+            <li><strong>With Your Consent:</strong> Any other sharing will only happen after we obtain your permission.</li>
+          </ul>
+          <div class="highlight-box">
+            <i class="fas fa-eye-slash"></i> <strong>Third-party links:</strong> Our Site may contain links to external sites. We are not responsible for their privacy practices.
+          </div>
+        </div>
+
+        <!-- 5. cookies and tracking -->
+        <div id="cookies" class="privacy-section">
+          <h2><i class="fas fa-cookie-bite"></i> 5. Cookies & Tracking Technologies</h2>
+          <p>We use cookies, beacons, and similar technologies to enhance your browsing, remember preferences, and analyze site traffic. You can manage cookie preferences via your browser settings. Essential cookies cannot be disabled as they enable core functionality like shopping cart and checkout.</p>
+          <p>Types of cookies we use: <strong>strictly necessary</strong>, <strong>performance/analytics</strong>, <strong>functional</strong>, and <strong>targeting/advertising</strong> (only with your consent). You can adjust your cookie settings at any time via our cookie banner.</p>
+        </div>
+
+        <!-- 6. your privacy rights -->
+        <div id="rights" class="privacy-section">
+          <h2><i class="fas fa-user-check"></i> 6. Your Privacy Rights</h2>
+          <p>Depending on your location (e.g., GDPR, CCPA/CPRA), you may have the following rights regarding your personal data:</p>
+          <ul>
+            <li><strong>Access:</strong> Request a copy of the data we hold about you.</li>
+            <li><strong>Correction:</strong> Update inaccurate or incomplete information.</li>
+            <li><strong>Deletion:</strong> Request erasure of your data (subject to legal exceptions).</li>
+            <li><strong>Opt-out:</strong> Refuse the sale of your personal information (we do not sell data).</li>
+            <li><strong>Data Portability:</strong> Receive a structured, machine-readable copy of your data.</li>
+            <li><strong>Withdraw Consent:</strong> For any processing based on consent, you may withdraw at any time.</li>
+          </ul>
+          <p>To exercise any rights, contact us at <strong>privacy@nebulamarket.com</strong>. We will respond within 30 days. We never discriminate against you for exercising your privacy rights.</p>
+        </div>
+
+        <!-- 7. data security -->
+        <div id="security" class="privacy-section">
+          <h2><i class="fas fa-shield-hawk"></i> 7. Data Security</h2>
+          <p>We implement industry-standard safeguards, including SSL encryption, firewalls, and restricted access to sensitive data. While no system is 100% secure, we regularly update our security measures and conduct vulnerability assessments. In the event of a data breach, we will notify affected users and authorities as required by applicable laws.</p>
+          <p>Payment information is processed by PCI DSS-compliant partners; we do not store full credit card details on our servers.</p>
+        </div>
+
+        <!-- 8. children's privacy -->
+        <div id="children" class="privacy-section">
+          <h2><i class="fas fa-child"></i> 8. Children's Privacy</h2>
+          <p>Nebula Market does not knowingly collect personal information from children under the age of 13 (or under 16 in certain jurisdictions). If you believe we have inadvertently collected such data, please contact us immediately so we can delete it.</p>
+        </div>
+
+        <!-- 9. international data transfers -->
+        <div id="international" class="privacy-section">
+          <h2><i class="fas fa-globe-americas"></i> 9. International Transfers</h2>
+          <p>Our operations are based in the United States, but we may work with service providers worldwide. If you access our Site from outside the US, your data may be transferred to and processed in countries with different data protection laws. For transfers from the EEA/UK, we rely on standard contractual clauses or adequacy decisions where applicable. By using Nebula Market, you consent to such transfers.</p>
+        </div>
+
+        <!-- 10. changes to this policy -->
+        <div id="changes" class="privacy-section">
+          <h2><i class="fas fa-history"></i> 10. Changes to This Privacy Policy</h2>
+          <p>We may update this policy from time to time to reflect changes in our practices or legal obligations. The "effective date" at the top indicates the latest revision. Material changes will be notified via email or a prominent notice on our Site. Your continued use after changes signifies acceptance of the updated policy.</p>
+        </div>
+
+        <!-- 11. contact info -->
+        <div id="contact" class="privacy-section">
+          <h2><i class="fas fa-comet"></i> 11. Contact Our Data Guardian</h2>
+          <p>For any privacy-related inquiries, complaints, or requests, please reach out to our dedicated Privacy Team:</p>
+          <p><i class="fas fa-envelope"></i> <strong>Email:</strong> privacy@nebulamarket.com<br>
+          <i class="fas fa-map-pin"></i> <strong>Mail:</strong> Nebula Market — Data Protection, 42 Celestial Lane, Suite 9, Los Angeles, CA 90014, USA</p>
+          <p>EU/UK residents may also contact our GDPR representative at <strong>eu.rep@nebulamarket.com</strong>. You have the right to lodge a complaint with your local supervisory authority.</p>
+        </div>
+
+        <hr>
+        <p style="text-align: center; font-size: 0.85rem; color:#7b6e5d;">By exploring Nebula Market, you entrust us with your data — we honor that trust with clarity and care.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- footer: same unique identity -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>NEBULA MARKET</h4>
+        <p>cosmic curiosity shop <br>since 2025</p>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-pinterest"></i>
+          <i class="fab fa-x-twitter"></i>
+        </div>
+      </div>
+      <div class="footer-col">
+        
+    </div>
+    <div class="copyright">
+      <i class="far fa-copyright"></i> 2026 NEBULA MARKET — where galaxies meet craftsmanship. all rights reserved. | <a href="#" style="color:#c45c4a;">Privacy Policy</a> | <a href="#" style="color:#c45c4a;">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<!-- smooth TOC scrolling script -->
+<script>
+  document.querySelectorAll('.privacy-toc a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const hash = this.getAttribute('href');
+      if (hash && hash.startsWith('#')) {
+        e.preventDefault();
+        const target = document.querySelector(hash);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          history.pushState(null, null, hash);
+        }
+      }
+    });
+  });
+  if (window.location.hash) {
+    const el = document.querySelector(window.location.hash);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>
